@@ -19,13 +19,13 @@
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="home">
-<a class="skip-link" href="#data-first">Skip to work</a>
+<a class="skip-link" href="#work">Skip to work</a>
 
 <nav class="site-nav" aria-label="Main">
   <a class="nav-name" href="#top"><span class="nav-avatar" aria-hidden="true">LY</span>Laura Yuan</a>
   <ul class="nav-links">
-    <li><a href="#data-first">Work</a></li>
-    <li><a href="#in-the-field">Experience</a></li>
+    <li><a href="#work">Work</a></li>
+    <li class="opt"><a href="path.html">My path</a></li>
     <li class="opt"><a href="#art">Art</a></li>
     <li class="opt"><a href="#about">About</a></li>
     <li class="opt"><a href="#contact">Contact</a></li>
@@ -45,37 +45,143 @@
     <div class="paper-piece piece-cogs">Cognitive science</div>
     <div class="paper-piece piece-art">Visual arts</div>
   </div>
-  <p class="avail"><span class="dot" aria-hidden="true"></span>Open to Summer 2027 internships · UX, product, data &amp; AI</p>
+  <p class="avail"><span class="dot" aria-hidden="true"></span>Open to Summer 2027 internships · UX design, UX engineering &amp; product</p>
   <h1>I check my hunches with data before I design.</h1>
-  <p class="hero-lede">Second-year at UC San Diego in data science and cognitive science. I started out in the models. Lately I keep ending up with the people who have to use them.</p>
+  <p class="hero-lede">UX designer studying data science and cognitive science at UC San Diego. I back my design decisions with real data, and I build what I design with AI.</p>
   <p class="hero-philosophy">Good interfaces don't show off the model. They show off the person using it.</p>
   <div class="hurry">
-    <span class="hurry-label">In a hurry?</span>
+    <span class="hurry-label">Start here</span>
+    <a class="pill-link" href="work/bistro.html"><span class="k">UX + data</span>The Missing Estimate</a>
     <a class="pill-link" href="work/datahacks.html"><span class="k">UX</span>DataHacks portal</a>
-    <a class="pill-link" href="work/bistro.html"><span class="k">UX</span>The Missing Estimate</a>
-    <a class="pill-link" href="work/background-noise.html"><span class="k">ML</span>Background Noise</a>
-    <a class="pill-link" href="work/clearmed.html"><span class="k">AI</span>ClearMed</a>
-    <a class="pill-link" href="work/china-telecom.html"><span class="k">Internship</span>China Telecom</a>
+    <a class="pill-link" href="https://live-cogsci-lab.app.space" target="_blank" rel="noopener"><span class="k">Build</span>Live CogSci Lab</a>
   </div>
-  <div class="scroll-hint" aria-hidden="true">or scroll for the story
+  <div class="scroll-hint" aria-hidden="true">or scroll for my work
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- 01 · DATA FIRST -->
-  <section class="chapter" id="data-first" data-chapter="Data first">
+  <!-- 01 · SELECTED WORK -->
+  <section class="chapter" id="work" data-chapter="Selected work">
     <span class="par ghost-num right" data-speed="-0.09" aria-hidden="true">01</span>
     <div class="par blob hide-sm" data-speed="-0.05" style="left:-120px;top:420px;--rot:-6deg" aria-hidden="true"></div>
-    <svg class="par floater hide-sm" data-speed="0.14" viewBox="0 0 120 80" style="right:2%;top:120px;width:120px;--rot:-10deg" aria-hidden="true"><path d="M6 46 C26 26, 44 24, 60 40 C70 22, 92 12, 114 18 C98 26, 86 40, 80 54 C66 50, 54 56, 46 66 C40 56, 24 48, 6 46Z" fill="var(--blue-light)"/><circle cx="96" cy="22" r="2.4" fill="var(--text)"/></svg>
     <div class="chapter-head reveal" data-r="left">
-      <span class="chapter-num">01 · Data first</span>
-      <h2 class="chapter-title">I started in the data.</h2>
-      <p class="chapter-lede">Models, pipelines, accuracy scores. But the most interesting results kept turning out to be about people: who has to trust the model, and who has to read the dashboard.</p>
+      <span class="chapter-num">01 · Selected work</span>
+      <h2 class="chapter-title">Design I can back up.</h2>
+      <p class="chapter-lede">Three projects where I started from what people actually did, not what I assumed they did.</p>
     </div>
     <div class="cards" data-stagger>
       <article class="card has-try wide reveal" data-r="pop">
+        <div class="card-paper">
+        <div class="card-visual" style="background:var(--bg2);display:grid;place-items:center;padding:22px"><img src="assets/img/bistro-checkout.webp" alt="Triton2Go checkout at the Bistro showing Ready in 24 min, a number the emailed receipt never records" loading="lazy" style="width:auto;height:auto;max-height:320px;max-width:100%;object-fit:contain;border-radius:18px;box-shadow:var(--shadow)"></div>
+        <div class="card-body">
+          <span class="badge coral">Data-backed UX · 125 real orders · 22-student survey</span>
+          <h3><a class="card-link" href="work/bistro.html">The Missing Estimate</a></h3>
+          <p class="hook">My hunch was wrong. Finding out why was the real work.</p>
+          <p>I tested my assumption about the campus dining app with 125 real orders, then asked the team that runs it why the data looked that way. The answer changed what was worth designing. A follow-up survey of 22 students led UCSD Dining to make my dish-photo proposal its top priority for the next app update.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Figma</span><span class="chip">Data analysis</span></div>
+          <div class="card-actions"><span class="more">Read the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><a class="try-link" href="work/bistro.html#diagnosis">See what I learned <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+        </div>
+      </article>
+      <article class="card has-try wide flip reveal" data-r="pop">
+        <div class="card-paper">
+        <div class="card-visual dh">
+          <img src="assets/img/datahacks-screens/q1.webp" alt="DataHacks 2027 applicant portal, About You step, Nether theme" loading="lazy">
+          <img class="mini-dyno" src="assets/img/datahacks/dyno-green-waving.webp" alt="" aria-hidden="true">
+        </div>
+        <div class="card-body">
+          <span class="badge">DS3 · DataHacks 2027 · Live portal</span>
+          <h3><a class="card-link" href="work/datahacks.html">Never Wonder Where You Stand</a></h3>
+          <p class="hook">A hackathon portal that always tells applicants where they stand.</p>
+          <p>The DataHacks 2027 applicant portal, now live. I co-designed it and owned the application, status and waiver flows, plus the design system. I also hand-painted the mascot, Dyno, and his sticker series.</p>
+          <div class="chips"><span class="chip">Figma</span><span class="chip">User flows</span><span class="chip">Design system</span><span class="chip">Procreate</span></div>
+          <div class="card-actions"><span class="more">Read the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><a class="try-link" href="work/datahacks.html#stickerSheet">Play with the stickers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+        </div>
+      </article>
+      <a class="card wide flip reveal" data-r="pop" href="https://live-cogsci-lab.app.space" target="_blank" rel="noopener">
+        <div class="card-paper">
+        <div class="card-visual svg" aria-hidden="true">
+          <svg viewBox="0 0 320 200"><rect width="320" height="200" fill="var(--bg2)"/>
+            <g font-family="Sora, sans-serif" text-anchor="middle">
+              <rect x="70" y="26" width="180" height="82" rx="6" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/>
+              <text x="160" y="56" font-size="10" fill="var(--muted)">join code</text>
+              <text x="160" y="84" font-size="22" font-weight="700" fill="var(--text)">4 7 2 9</text>
+              <line x1="160" y1="108" x2="160" y2="120" stroke="var(--border)" stroke-width="2"/>
+              <g fill="var(--bg3)" stroke="var(--blue)" stroke-width="1.6">
+                <rect x="58" y="130" width="34" height="56" rx="6"/><rect x="118" y="130" width="34" height="56" rx="6"/>
+                <rect x="178" y="130" width="34" height="56" rx="6"/><rect x="238" y="130" width="34" height="56" rx="6"/>
+              </g>
+              <g fill="var(--accent2)"><circle cx="75" cy="158" r="5"/><circle cx="135" cy="158" r="5"/><circle cx="195" cy="158" r="5"/><circle cx="255" cy="158" r="5"/></g>
+              <text x="160" y="20" font-size="9" fill="var(--coral-ink)">me → my class → research</text>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="badge">Full-stack app · Built with Claude Code · Nov 2026</span>
+          <h3>Live CogSci Lab</h3>
+          <p class="hook">Classic psychology experiments, run live in a lecture hall.</p>
+          <p>An instructor projects a QR code, students join on their phones, and the server quietly assigns each one a condition for anchoring, framing or Stroop. Everyone predicts the class's effect, then each phone shows a personal debrief: what I did, what my class did, what published research found. I chose the idea and the learning design, and made the privacy and data-quality calls. Answer tiles all look the same and there are no points or leaderboards, so nothing biases the data, and the name stays neutral so it doesn't prime anyone. I built it with an AI coding agent and tested it live on three phones.</p>
+          <div class="chips"><span class="chip">React + TypeScript</span><span class="chip">DeepSpace SDK</span><span class="chip">Real-time sync</span><span class="chip">Claude Code</span><span class="chip">Experiment design</span></div>
+          <span class="more">Try the live app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="more"><object><a href="https://github.com/laura06919-max/live-cogsci-lab" target="_blank" rel="noopener">See the code on GitHub</a></object></span>
+        </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- 02 · MORE WORK -->
+  <section class="chapter alt" id="more-work" data-chapter="More work">
+    <span class="par ghost-num left" data-speed="-0.09" aria-hidden="true">02</span>
+    <div class="chapter-head reveal" data-r="right">
+      <span class="chapter-num">02 · More work</span>
+      <h2 class="chapter-title">The data and AI behind it.</h2>
+      <p class="chapter-lede">Research, an internship and AI projects that taught me how models behave, and how people read what they say.</p>
+    </div>
+    <div class="cards" data-stagger>
+      <a class="card reveal" data-r="pop" href="work/clearmed.html">
+        <div class="card-paper">
+        <div class="card-visual svg" aria-hidden="true">
+          <svg viewBox="0 0 320 200"><rect width="320" height="200" fill="var(--bg2)"/>
+            <g font-family="Sora, sans-serif" font-size="9" text-anchor="middle" fill="var(--muted)">
+              <line x1="40" y1="90" x2="280" y2="90" stroke="var(--border)" stroke-width="2"/>
+              <path d="M160 104 C175 140, 215 140, 220 104" fill="none" stroke="var(--accent2)" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <circle cx="40" cy="90" r="14" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/><text x="40" y="124">extract</text>
+              <circle cx="100" cy="90" r="14" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/><text x="100" y="124">simplify</text>
+              <circle cx="160" cy="90" r="14" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/><text x="160" y="70">check</text>
+              <circle cx="220" cy="90" r="14" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/><text x="220" y="70">fix</text>
+              <circle cx="280" cy="90" r="17" fill="var(--accent2)"/><text x="280" y="124" fill="var(--text)">readability (me)</text>
+              <text x="190" y="152" fill="var(--coral-ink)">max 2 loops</text>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <span class="badge">ACM AI · Multi-agent LLMs · In progress</span>
+          <h3>Plain Words, Same Facts</h3>
+          <p class="hook">Rewriting medical text for patients without losing a single fact.</p>
+          <p>ClearMed: five AI agents that rewrite hospital paperwork for patients without inventing anything. I own the Readability agent and the pipeline integration.</p>
+          <div class="chips"><span class="chip">LangGraph</span><span class="chip">Ollama</span><span class="chip">LLM evaluation</span></div>
+          <span class="more">Read the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+        </div>
+      </a>
+      <a class="card reveal" data-r="pop" href="work/china-telecom.html">
+        <div class="card-paper">
+        <div class="card-visual" style="background:#0F161E"><img src="assets/img/telecom/hero-tower-painting.webp" alt="My painting of the China Telecom Dongguan tower at night" loading="lazy" style="object-position:80% 40%"></div>
+        <div class="card-body">
+          <span class="badge coral">Internship · China Telecom · Summer 2026</span>
+          <h3>SmartCloud, Dongguan</h3>
+          <p class="hook">A summer inside a telecom giant's AI and cloud teams, told through my paintings.</p>
+          <p>Delivery and Monitoring Center rotations. I built a slide-generation agent on TeleAgent with a check that catches invented facts. And I found my own active-learning logic running a city's fault triage.</p>
+          <div class="chips"><span class="chip">TeleAgent</span><span class="chip">LLM agents</span><span class="chip">Fieldwork</span></div>
+          <span class="more">See the experience <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+        </div>
+      </a>
+      <article class="card has-try reveal" data-r="pop">
         <div class="card-paper">
         <div class="card-visual svg" aria-hidden="true">
           <svg viewBox="0 0 320 180"><rect width="320" height="180" fill="var(--bg2)"/>
@@ -115,169 +221,17 @@
         </div>
         </div>
       </a>
-      <div class="card reveal offset" data-r="right" style="clip-path:none;background:none;justify-content:center;rotate:0deg">
-        <div class="interlude" style="padding:10px 6px;text-align:left">
-          <p style="font-size:22px;margin:0">"If it says 'probably species X, but not confident,' what is a biologist supposed to do with that?"</p>
-          <span>Sitting with that question is what turned me toward human-centered design.</span>
-        </div>
-      </div>
     </div>
-  </section>
-
-  <!-- 02 · THEN PEOPLE -->
-  <section class="chapter alt band" id="then-people" data-chapter="Then people">
-    <span class="par ghost-num left" data-speed="-0.09" aria-hidden="true">02</span>
-    <div class="par flyer" data-fly aria-hidden="true"><span class="banner">now designing for people →</span><span class="rope"></span><img src="assets/img/datahacks/dyno-green-standing.webp" alt=""></div>
-    <img class="par floater hide-sm" data-speed="0.18" src="assets/img/datahacks/sticker-loot-chest.webp" alt="" aria-hidden="true" style="left:-30px;bottom:120px;width:120px;--rot:-12deg">
-    <div class="chapter-head reveal" data-r="right" style="padding-top:70px">
-      <span class="chapter-num">02 · Then people</span>
-      <h2 class="chapter-title">So I started designing for them.</h2>
-      <p class="chapter-lede">Both of these projects come from the same question: what does someone need to know, at the exact moment they need to know it?</p>
-    </div>
-    <div class="cards" data-stagger>
-      <article class="card has-try wide reveal" data-r="pop">
-        <div class="card-paper">
-        <div class="card-visual dh">
-          <img src="assets/img/datahacks-screens/q1.webp" alt="DataHacks 2027 applicant portal, About You step, Nether theme" loading="lazy">
-          <img class="mini-dyno" src="assets/img/datahacks/dyno-green-waving.webp" alt="" aria-hidden="true">
-        </div>
-        <div class="card-body">
-          <span class="badge">DS3 · DataHacks 2027 · Live portal</span>
-          <h3><a class="card-link" href="work/datahacks.html">Never Wonder Where You Stand</a></h3>
-          <p class="hook">A hackathon portal that always tells applicants where they stand.</p>
-          <p>The DataHacks 2027 applicant portal, now live. I co-designed it and owned the application, status and waiver flows, plus the design system. I also hand-painted the mascot, Dyno, and his sticker series.</p>
-          <div class="chips"><span class="chip">Figma</span><span class="chip">User flows</span><span class="chip">Design system</span><span class="chip">Procreate</span></div>
-          <div class="card-actions"><span class="more">Read the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><a class="try-link" href="work/datahacks.html#stickerSheet">Play with the stickers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-        </div>
-        </div>
-      </article>
-      <article class="card has-try wide flip reveal" data-r="pop">
-        <div class="card-paper">
-        <div class="card-visual" style="background:var(--bg2);display:grid;place-items:center;padding:22px"><img src="assets/img/bistro-checkout.webp" alt="Triton2Go checkout at the Bistro showing Ready in 24 min, a number the emailed receipt never records" loading="lazy" style="width:auto;height:auto;max-height:320px;max-width:100%;object-fit:contain;border-radius:18px;box-shadow:var(--shadow)"></div>
-        <div class="card-body">
-          <span class="badge coral">Discovery · 125 real orders · Stakeholder interview</span>
-          <h3><a class="card-link" href="work/bistro.html">The Missing Estimate</a></h3>
-          <p class="hook">My hunch was wrong. Finding out why was the real work.</p>
-          <p>I tested my assumption about the campus dining app with 125 real orders, then asked the team that runs it why the data looked that way. The answer changed what was worth designing, and pointed me to a problem I can actually move.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">Figma</span><span class="chip">Data analysis</span></div>
-          <div class="card-actions"><span class="more">Read the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><a class="try-link" href="work/bistro.html#diagnosis">See what I learned <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-        </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- 03 · IN THE FIELD -->
-  <section class="chapter" id="in-the-field" data-chapter="In the field">
-    <span class="par ghost-num right" data-speed="-0.09" aria-hidden="true">03</span>
-    <div class="par blob hide-sm" data-speed="-0.05" style="left:-140px;top:300px;--rot:-8deg" aria-hidden="true"></div>
-    <div class="chapter-head reveal" data-r="left">
-      <span class="chapter-num">03 · In the field</span>
-      <h2 class="chapter-title">Then I saw it at city scale.</h2>
-      <p class="chapter-lede">A summer inside China Telecom's Dongguan headquarters: building an AI tool, delivering it to real clients, and watching a whole city's network get triaged.</p>
-    </div>
-    <div class="cards">
-      <a class="card wide reveal" data-r="pop" href="work/china-telecom.html">
-        <div class="card-paper">
-        <div class="card-visual" style="background:#0F161E"><img src="assets/img/telecom/hero-tower-painting.webp" alt="My painting of the China Telecom Dongguan tower at night" loading="lazy" style="object-position:80% 40%"></div>
-        <div class="card-body">
-          <span class="badge coral">Internship · China Telecom · Summer 2026</span>
-          <h3>SmartCloud, Dongguan</h3>
-          <p class="hook">A summer inside a telecom giant's AI and cloud teams, told through my paintings.</p>
-          <p>Delivery and Monitoring Center rotations. I built a slide-generation agent on TeleAgent with a check that catches invented facts. And I found my own active-learning logic running a city's fault triage.</p>
-          <div class="chips"><span class="chip">TeleAgent</span><span class="chip">LLM agents</span><span class="chip">Fieldwork</span></div>
-          <span class="more">See the experience <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <!-- 04 · RIGHT NOW -->
-  <section class="chapter alt" id="right-now" data-chapter="Right now">
-    <span class="par ghost-num left" data-speed="-0.09" aria-hidden="true">04</span>
-    <div class="par blob coral hide-sm" data-speed="-0.05" style="right:-140px;top:260px;--rot:8deg" aria-hidden="true"></div>
-    <div class="chapter-head reveal" data-r="right">
-      <span class="chapter-num">04 · Right now</span>
-      <h2 class="chapter-title">Making AI readable.</h2>
-      <p class="chapter-lede">This quarter I'm working where the model meets the person who has to read its output.</p>
-    </div>
-    <div class="cards">
-      <a class="card wide flip reveal" data-r="pop" href="work/clearmed.html">
-        <div class="card-paper">
-        <div class="card-visual svg" aria-hidden="true">
-          <svg viewBox="0 0 320 200"><rect width="320" height="200" fill="var(--bg2)"/>
-            <g font-family="Sora, sans-serif" font-size="9" text-anchor="middle" fill="var(--muted)">
-              <line x1="40" y1="90" x2="280" y2="90" stroke="var(--border)" stroke-width="2"/>
-              <path d="M160 104 C175 140, 215 140, 220 104" fill="none" stroke="var(--accent2)" stroke-width="1.5" stroke-dasharray="4 3"/>
-              <circle cx="40" cy="90" r="14" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/><text x="40" y="124">extract</text>
-              <circle cx="100" cy="90" r="14" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/><text x="100" y="124">simplify</text>
-              <circle cx="160" cy="90" r="14" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/><text x="160" y="70">check</text>
-              <circle cx="220" cy="90" r="14" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/><text x="220" y="70">fix</text>
-              <circle cx="280" cy="90" r="17" fill="var(--accent2)"/><text x="280" y="124" fill="var(--text)">readability (me)</text>
-              <text x="190" y="152" fill="var(--coral-ink)">max 2 loops</text>
-            </g>
-          </svg>
-        </div>
-        <div class="card-body">
-          <span class="badge">ACM AI · Multi-agent LLMs · In progress</span>
-          <h3>Plain Words, Same Facts</h3>
-          <p class="hook">Rewriting medical text for patients without losing a single fact.</p>
-          <p>ClearMed: five AI agents that rewrite hospital paperwork for patients without inventing anything. I own the Readability agent and the pipeline integration.</p>
-          <div class="chips"><span class="chip">LangGraph</span><span class="chip">Ollama</span><span class="chip">LLM evaluation</span></div>
-          <span class="more">Read the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        </div>
-      </a>
-      <a class="card wide flip reveal" data-r="pop" href="https://live-cogsci-lab.app.space" target="_blank" rel="noopener">
-        <div class="card-paper">
-        <div class="card-visual svg" aria-hidden="true">
-          <svg viewBox="0 0 320 200"><rect width="320" height="200" fill="var(--bg2)"/>
-            <g font-family="Sora, sans-serif" text-anchor="middle">
-              <rect x="70" y="26" width="180" height="82" rx="6" fill="var(--bg3)" stroke="var(--blue)" stroke-width="2"/>
-              <text x="160" y="56" font-size="10" fill="var(--muted)">join code</text>
-              <text x="160" y="84" font-size="22" font-weight="700" fill="var(--text)">4 7 2 9</text>
-              <line x1="160" y1="108" x2="160" y2="120" stroke="var(--border)" stroke-width="2"/>
-              <g fill="var(--bg3)" stroke="var(--blue)" stroke-width="1.6">
-                <rect x="58" y="130" width="34" height="56" rx="6"/><rect x="118" y="130" width="34" height="56" rx="6"/>
-                <rect x="178" y="130" width="34" height="56" rx="6"/><rect x="238" y="130" width="34" height="56" rx="6"/>
-              </g>
-              <g fill="var(--accent2)"><circle cx="75" cy="158" r="5"/><circle cx="135" cy="158" r="5"/><circle cx="195" cy="158" r="5"/><circle cx="255" cy="158" r="5"/></g>
-              <text x="160" y="20" font-size="9" fill="var(--coral-ink)">me → my class → research</text>
-            </g>
-          </svg>
-        </div>
-        <div class="card-body">
-          <span class="badge">Full-stack app · Built with Claude Code · Nov 2026</span>
-          <h3>Live CogSci Lab</h3>
-          <p class="hook">Classic psychology experiments, run live in a lecture hall.</p>
-          <p>An instructor projects a QR code, students join on their phones, and the server quietly assigns each one a condition for anchoring, framing or Stroop. Everyone predicts the class's effect, then each phone shows a personal debrief: what I did, what my class did, what published research found. I chose the idea and the learning design, and made the privacy and data-quality calls. Answer tiles all look the same and there are no points or leaderboards, so nothing biases the data, and the name stays neutral so it doesn't prime anyone. I built it with an AI coding agent and tested it live on three phones.</p>
-          <div class="chips"><span class="chip">React + TypeScript</span><span class="chip">DeepSpace SDK</span><span class="chip">Real-time sync</span><span class="chip">Claude Code</span><span class="chip">Experiment design</span></div>
-          <span class="more">Try the live app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-          <span class="more"><object><a href="https://github.com/laura06919-max/live-cogsci-lab" target="_blank" rel="noopener">See the code on GitHub</a></object></span>
-        </div>
-        </div>
-      </a>
-      <div class="card wide reveal" data-r="pop">
-        <div class="card-paper">
-        <div class="card-body">
-          <span class="badge">Up next · Jan–May 2027</span>
-          <h3>Break Through Tech Agentic AI Fellow</h3>
-          <p>I was selected for Break Through Tech's Winter 2027 Agentic AI Foundations program. Over 16 weeks my team will design, evaluate and deploy an AI agent for a real-world problem, ending with a public, working agent and a live demo. I'll add the project here as it takes shape.</p>
-          <div class="chips"><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">RAG</span><span class="chip">LangSmith</span><span class="chip">FastAPI + Docker</span></div>
-        </div>
-        </div>
-      </div>
-    </div>
+    <p class="reveal" style="margin-top:40px;text-align:center"><a class="ghost-btn" href="path.html">Curious how I got here? See my path →</a></p>
   </section>
 
   <!-- 05 · ART -->
   <section class="chapter band sand" id="art" data-chapter="The other half">
-    <span class="par ghost-num right" data-speed="-0.09" aria-hidden="true">05</span>
+    <span class="par ghost-num right" data-speed="-0.09" aria-hidden="true">03</span>
     <div class="par frame floater hide-sm" data-speed="0.14" style="right:4%;top:60px;--rot:-7deg" aria-hidden="true"><span class="tape"></span><img src="assets/img/art/thumb/slot-canyon.webp" alt=""></div>
     <div class="par frame floater hide-sm" data-speed="0.25" style="right:22%;top:150px;--rot:5deg" aria-hidden="true"><span class="tape"></span><img src="assets/img/art/thumb/digital-cafe.webp" alt=""></div>
     <div class="chapter-head reveal" data-r="left">
-      <span class="chapter-num">05 · The other half</span>
+      <span class="chapter-num">03 · The other half</span>
       <h2 class="chapter-title">And I paint.</h2>
       <p class="chapter-lede">Oil, acrylic, gouache and Procreate. Painting is where I learned to look at something for a long time before deciding what's wrong with it, which turns out to be most of design.</p>
     </div>
@@ -305,9 +259,9 @@
 
   <!-- 05 · ABOUT -->
   <section class="chapter alt" id="about" data-chapter="About">
-    <span class="par ghost-num left" data-speed="-0.09" aria-hidden="true">06</span>
+    <span class="par ghost-num left" data-speed="-0.09" aria-hidden="true">04</span>
     <div class="chapter-head reveal" data-r="right">
-      <span class="chapter-num">06 · About</span>
+      <span class="chapter-num">04 · About</span>
       <h2 class="chapter-title">Hi, I'm Laura.</h2>
     </div>
     <div class="about-intro reveal">
@@ -315,15 +269,15 @@
       <p><strong>Second-year at UCSD</strong>, equally happy in front of a Jupyter notebook or a canvas. I've lived in a lot of places, which may be why I'm always asking who a thing was built for, and who got left out.</p>
     </div>
     <div class="about-grid" data-stagger>
-      <div class="about-card reveal"><h3>Currently</h3><p>ML research at Engineers for Exploration with the San Diego Zoo, designing for DataHacks 2027, and building the Readability agent for ClearMed.</p></div>
-      <div class="about-card reveal"><h3>Looking for</h3><p>Summer 2027 internships in product, UX and data/AI, plus HCI research where data and human experience meet.</p></div>
+      <div class="about-card reveal"><h3>Currently</h3><p>Designing for DataHacks 2027, building the Readability agent for ClearMed, and ML research at Engineers for Exploration. Starting the Break Through Tech Agentic AI Fellowship in January 2027.</p></div>
+      <div class="about-card reveal"><h3>Looking for</h3><p>Summer 2027 internships in UX design, UX engineering and product, plus HCI research where data and human experience meet.</p></div>
       <div class="about-card reveal"><h3>Education</h3><p>B.S. Data Science, minor in Cognitive Science, UC San Diego, class of 2029.</p></div>
       <div class="about-card reveal"><h3>Background</h3><p>I came to HCI through data science: building dashboards and realizing good data and good design are the same problem.</p></div>
     </div>
     <div class="toolbox reveal">
       <div><h3>Design</h3><div class="chips"><span class="chip">Figma</span><span class="chip">Prototyping</span><span class="chip">Design systems</span><span class="chip">Procreate</span></div></div>
       <div><h3>Data + ML</h3><div class="chips"><span class="chip">Python</span><span class="chip">scikit-learn</span><span class="chip">LangGraph</span><span class="chip">Ollama</span><span class="chip">Streamlit</span></div></div>
-      <div><h3>Build</h3><div class="chips"><span class="chip">HTML / CSS / JS</span><span class="chip">Vue 3</span><span class="chip">Java</span></div></div>
+      <div><h3>Build</h3><div class="chips"><span class="chip">HTML / CSS / JS</span><span class="chip">React</span><span class="chip">Claude Code</span></div></div>
     </div>
   </section>
 </main>
@@ -339,7 +293,7 @@
   </div>
 </section>
 
-<footer>Laura Yuan · UCSD 2029<small>Hand-coded, no template · <span id="laJollaTime"></span></small></footer>
+<footer>Laura Yuan · UCSD 2029<small>Designed and built, no template · <span id="laJollaTime"></span></small></footer>
 
 <div class="book-viewer" id="bookViewer" role="dialog" aria-modal="true" aria-label="Artwork viewer">
   <button class="icon-btn book-close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
